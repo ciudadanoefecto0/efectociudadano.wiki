@@ -25,3 +25,7 @@ https://www.acordasalvador.com/
 https://espirituemprendedor.mx/
 https://diarioindependiente.mx/
 https://www.despertarnuevoleon.mx/
+https://www.emprendernegocio.mx/
+https://www.efectociudadano.mx/
+
+
